@@ -1,8 +1,8 @@
 members:
   - name: "Vladimir Milchakov, PhD"
     role: "Founder & CEO"
-    affiliation: "Apex Qubits"
-    bio: "Vladimir is an experimental physicist with more than ten years in superconducting quantum hardware. He completed his PhD at CNRS Institut Néel, Université Grenoble Alpes, in 2022. At IQM Quantum Computers he designed quantum processors and led the Qubit Coherence Project. At Alice & Bob he worked on what limits superconducting qubits in the lab. Since June 2026 he has been a Research Fellow in the Quantum Computing and Devices (QCD) group at Aalto University. At Apex Qubits he leads design, fabrication and the experimental roadmap to the first processor-level demonstrator."
+    affiliation: "Aalto University"
+    bio: "Vladimir is an experimental physicist with more than ten years in superconducting quantum hardware. He completed his PhD at CNRS Institut Néel, Université Grenoble Alpes, in 2022. At IQM Quantum Computers he designed quantum processors and led the Qubit Coherence Project. At Alice & Bob he worked on what limits superconducting qubits in the lab. Since June 2026 he has been a Research Fellow in the Quantum Computing and Devices (QCD) group at Aalto University. He founded Apex Qubits and sets its course to the first processor-level demonstrator."
     image: "images/vladimir.jpg"
     email: "founder@apexqubits.com"
   - name: "Cyril Mori, PhD"

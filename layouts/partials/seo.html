@@ -27,7 +27,8 @@
 {{- $apex := dict "@type" "Organization" "name" "Apex Qubits" "url" "https://apexqubits.com/" }}
 {{- $cnrs := dict "@type" "Organization" "name" "CNRS" }}
 {{- $neel := dict "@type" "Organization" "name" "CNRS, Institut Néel" }}
-{{- $v := dict "@type" "Person" "name" "Vladimir Milchakov" "honorificSuffix" "PhD" "jobTitle" "Founder & CEO" "worksFor" $apex "affiliation" (dict "@type" "Organization" "name" "Apex Qubits") "email" "founder@apexqubits.com" "image" "https://apexqubits.com/images/vladimir.jpg" }}
+{{- $aalto := dict "@type" "Organization" "name" "Aalto University" }}
+{{- $v := dict "@type" "Person" "name" "Vladimir Milchakov" "honorificSuffix" "PhD" "jobTitle" "Founder & CEO, Apex Qubits" "worksFor" $aalto "affiliation" $apex "email" "founder@apexqubits.com" "image" "https://apexqubits.com/images/vladimir.jpg" }}
 {{- $c := dict "@type" "Person" "name" "Cyril Mori" "honorificSuffix" "PhD" "jobTitle" "Co-founder & CTO" "worksFor" $cnrs "affiliation" (slice $apex $neel) "image" "https://apexqubits.com/images/cyril.jpg" }}
 {{- $o := dict "@type" "Person" "name" "Olivier Buisson" "honorificSuffix" "PhD" "jobTitle" "Co-founder & Chief Scientist" "worksFor" $cnrs "affiliation" (slice $apex $neel) "image" "https://apexqubits.com/images/olivier.jpeg" }}
 {{- $g := dict "@context" "https://schema.org" "@graph" (slice $v $c $o) }}
